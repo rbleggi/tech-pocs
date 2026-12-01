@@ -29,9 +29,6 @@ Without this step everything is recorded under the human's name.
   notes (see "Audit trail" below) so the task links to the exact run.
 - The roles are names you write; Beads cannot verify them. The `agentId` is
   the real link to the transcript.
-- Run each `bd` command on its own: no pipes, `&&`, `;`, shell functions or `$` variables,
-  and no `head` or `grep` on its output. Any other form makes Claude Code stop and ask the
-  human for permission, which breaks an unattended run.
 
 ## 1. Plan
 
